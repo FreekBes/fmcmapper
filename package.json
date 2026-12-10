@@ -25,7 +25,7 @@
     "mc-anvil": "^2.0.15",
     "sharp": "^0.35.5",
     "ts-rcon": "^1.2.1",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^26.0.1",
