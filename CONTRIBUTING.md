@@ -167,6 +167,11 @@ See [Testing](#testing-your-changes) below. At minimum, render a world from the
 new version and confirm there's **no version-mismatch warning** and the colours
 look right.
 
+### 6. Update the README to mention the new version
+
+Update the "Supported Minecraft versions" section in [`README.md`](README.md)
+to include the new version.
+
 ## Testing your changes
 
 ### Automated tests

@@ -36,7 +36,8 @@ The following versions of Minecraft (Java Edition) are supported by fmcmapper:
 
 | Version | Container image tag  |
 |---------|----------------------|
-| 26.3.x  | `:26.3` or `:latest` |
+| 26.4.x  | `:26.4` or `:latest` |
+| 26.3.x  | `:26.3`              |
 | 26.2.x  | `:26.2`              |
 | 26.1.x  | `:26.2` ⚠️            |
 | 1.21.x  | `:26.2` ⚠️            |

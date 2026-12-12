@@ -9,8 +9,8 @@
 // biome_colors.json and the TINTS table in gamedata.ts were generated against
 // it; if a world reports a different DataVersion the colors may be stale and
 // should be regenerated with the map-color-dump mod for that version.
-export const TARGET_VERSION = '26.3';
-export const TARGET_DATA_VERSION = 5023;
+export const TARGET_VERSION = '26.4';
+export const TARGET_DATA_VERSION = 5136;
 
 // Always-submerged plants (no `waterlogged` property — they're implicitly in
 // water). The water-depth scan treats these, plus any waterlogged block, as part

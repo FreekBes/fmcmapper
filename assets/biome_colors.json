@@ -485,6 +485,24 @@
       "hex": "#3F76E4"
     }
   },
+  "minecraft:ice_caves": {
+    "grass": {
+      "RGB": 8434839,
+      "hex": "#80B497"
+    },
+    "foliage": {
+      "RGB": 6332795,
+      "hex": "#60A17B"
+    },
+    "dryFoliage": {
+      "RGB": 9402970,
+      "hex": "#8F7A5A"
+    },
+    "water": {
+      "RGB": 1332635,
+      "hex": "#14559B"
+    }
+  },
   "minecraft:ice_spikes": {
     "grass": {
       "RGB": 8434839,

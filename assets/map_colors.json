@@ -1506,6 +1506,17 @@
       5315355
     ]
   },
+  "minecraft:brittle_ice": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
   "minecraft:brown_banner": {
     "mapColorId": 13,
     "baseRGB": 9402184,
@@ -1837,6 +1848,50 @@
     ]
   },
   "minecraft:calcite": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:calcite_pillar": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:calcite_slab": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:calcite_stairs": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:calcite_wall": {
     "mapColorId": 36,
     "baseRGB": 13742497,
     "baseHex": "#D1B1A1",
@@ -2254,6 +2309,17 @@
       3866880
     ]
   },
+  "minecraft:chiseled_packed_ice": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
   "minecraft:chiseled_polished_blackstone": {
     "mapColorId": 29,
     "baseRGB": 1644825,
@@ -2307,6 +2373,17 @@
       14010764,
       16247203,
       8551254
+    ]
+  },
+  "minecraft:chiseled_soulshale": {
+    "mapColorId": 56,
+    "baseRGB": 3837580,
+    "baseHex": "#3A8E8C",
+    "shades": [
+      2647138,
+      3308152,
+      3837580,
+      1985354
     ]
   },
   "minecraft:chiseled_stone_bricks": {
@@ -5477,6 +5554,28 @@
       5526663
     ]
   },
+  "minecraft:ice_crystal": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
+  "minecraft:icicle": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
   "minecraft:infested_chiseled_stone_bricks": {
     "mapColorId": 9,
     "baseRGB": 10791096,
@@ -8139,6 +8238,50 @@
       5526663
     ]
   },
+  "minecraft:packed_ice_brick_slab": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
+  "minecraft:packed_ice_brick_stairs": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
+  "minecraft:packed_ice_brick_wall": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
+  "minecraft:packed_ice_bricks": {
+    "mapColorId": 5,
+    "baseRGB": 10526975,
+    "baseHex": "#A0A0FF",
+    "shades": [
+      7368884,
+      9079516,
+      10526975,
+      5526663
+    ]
+  },
   "minecraft:packed_mud": {
     "mapColorId": 10,
     "baseRGB": 9923917,
@@ -8896,6 +9039,94 @@
       1381653,
       1644825,
       855309
+    ]
+  },
+  "minecraft:polished_calcite": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_brick_slab": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_brick_stairs": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_brick_wall": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_bricks": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_slab": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_stairs": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
+    ]
+  },
+  "minecraft:polished_calcite_wall": {
+    "mapColorId": 36,
+    "baseRGB": 13742497,
+    "baseHex": "#D1B1A1",
+    "shades": [
+      9665649,
+      11835530,
+      13742497,
+      7232853
     ]
   },
   "minecraft:polished_cinnabar": {
@@ -11263,6 +11494,50 @@
       8882055
     ]
   },
+  "minecraft:snow_brick_slab": {
+    "mapColorId": 8,
+    "baseRGB": 16777215,
+    "baseHex": "#FFFFFF",
+    "shades": [
+      11842740,
+      14474460,
+      16777215,
+      8882055
+    ]
+  },
+  "minecraft:snow_brick_stairs": {
+    "mapColorId": 8,
+    "baseRGB": 16777215,
+    "baseHex": "#FFFFFF",
+    "shades": [
+      11842740,
+      14474460,
+      16777215,
+      8882055
+    ]
+  },
+  "minecraft:snow_brick_wall": {
+    "mapColorId": 8,
+    "baseRGB": 16777215,
+    "baseHex": "#FFFFFF",
+    "shades": [
+      11842740,
+      14474460,
+      16777215,
+      8882055
+    ]
+  },
+  "minecraft:snow_bricks": {
+    "mapColorId": 8,
+    "baseRGB": 16777215,
+    "baseHex": "#FFFFFF",
+    "shades": [
+      11842740,
+      14474460,
+      16777215,
+      8882055
+    ]
+  },
   "minecraft:soul_campfire": {
     "mapColorId": 34,
     "baseRGB": 8476209,
@@ -11539,14 +11814,14 @@
     ]
   },
   "minecraft:spruce_wall_hanging_sign": {
-    "mapColorId": 13,
-    "baseRGB": 9402184,
-    "baseHex": "#8F7748",
+    "mapColorId": 34,
+    "baseRGB": 8476209,
+    "baseHex": "#815631",
     "shades": [
-      6575154,
-      8087102,
-      9402184,
-      4931366
+      5979170,
+      7293482,
+      8476209,
+      4467993
     ]
   },
   "minecraft:spruce_wall_sign": {
