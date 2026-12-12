@@ -304,7 +304,7 @@ Images are published to the GitHub Container Registry and tagged by the
 Minecraft version they target:
 
 - `ghcr.io/freekbes/fmcmapper:26.3` — newest build for Minecraft 26.3 *(use this)*
-- `ghcr.io/freekbes/fmcmapper:26.3-<n>` — a specific immutable build, for rollback
+- `ghcr.io/freekbes/fmcmapper:26.3-<sha>` — the build of a specific commit (7-char short SHA), for rollback
 - `ghcr.io/freekbes/fmcmapper:latest` — newest build overall
 
 With `pull_policy: always`, `docker compose up` re-pulls the moving `:26.3` tag,

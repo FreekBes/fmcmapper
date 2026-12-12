@@ -46,7 +46,7 @@ jobs:
           tags: |
             type=raw,value=latest
             type=raw,value=${{ steps.ver.outputs.version }}
-            type=raw,value=${{ steps.ver.outputs.version }}-${{ github.run_number }}
+            type=sha,prefix=${{ steps.ver.outputs.version }}-,format=short
           labels: |
             org.opencontainers.image.title=fmcmapper map-color-dump
             org.opencontainers.image.description=Modded Minecraft server that dumps Minecraft's vanilla map + biome colours to JSON for the fmcmapper project and then exits. Docs: github.com/FreekBes/fmcmapper/tree/master/MapColorDumpMod

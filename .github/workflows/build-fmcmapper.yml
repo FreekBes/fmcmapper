@@ -34,7 +34,7 @@ jobs:
       # Single source for OCI labels AND annotations. created / revision / source /
       # licenses are filled in automatically; we override title / description /
       # version. Tags: moving :latest and :<mcver>, plus an immutable
-      # :<mcver>-<run_number> for rollback. Annotations are emitted at the image
+      # :<mcver>-<short sha> for rollback. Annotations are emitted at the image
       # index level, which is where GHCR reads the package description.
       - name: Docker metadata
         id: meta
@@ -47,7 +47,7 @@ jobs:
           tags: |
             type=raw,value=latest
             type=raw,value=${{ steps.ver.outputs.version }}
-            type=raw,value=${{ steps.ver.outputs.version }}-${{ github.run_number }}
+            type=sha,prefix=${{ steps.ver.outputs.version }}-,format=short
           labels: |
             org.opencontainers.image.title=fmcmapper
             org.opencontainers.image.description=Renders a Minecraft world into an in-game-map-styled web map and serves it over HTTP (built-in nginx). Docs: github.com/FreekBes/fmcmapper
